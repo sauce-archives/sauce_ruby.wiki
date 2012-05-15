@@ -1,6 +1,6 @@
 ## Introduction
 
-[Cucumber](http://www.cukes.info) is a behavior-driven development framework that, when coupled with [Capybara](http://jnicklas.github.com/capybara/), provides a very good foundation for writing acceptance tests that use Sauce Labs.
+[Cucumber](http://cukes.info) is a behavior-driven development framework that, when coupled with [Capybara](http://jnicklas.github.com/capybara/), provides a very good foundation for writing acceptance tests that use Sauce Labs.
 
 In order to use the Sauce gem's Cucumber+Capybara support, add the following to your `features/support/env.rb`
 
