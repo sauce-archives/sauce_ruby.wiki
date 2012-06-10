@@ -46,3 +46,31 @@ Then /^I should see an exact match on the Ruby Gems search page$/ do
 end
 
 ```
+
+## Testing internal sites
+
+The Sauce gem contains supports [Sauce Connect](https://saucelabs.com/docs/sauce-connect) out of the box, but it is disabled by default for Cucumber+Capybara integration.
+
+Enabling Sauce Connect *will* slow down your tests, but can provide greater flexibility for testing against a local development server.
+
+Add the following line to your `features/support/env.rb` to enable Sauce Connect:
+
+```ruby
+Sauce.config do |c|
+  c[:start_tunnel] = true
+end
+```
+
+The `:start_tunnel` setting will start Sauce Connect at the beginning of a `cucumber` run, and tear it down when `cucumber` exits. Since this will slow down the speed in which you are able to iterate on tests, it is recommended that you use a long-running Sauce Connect tunnel. Execute `sauce connect` in another terminal, and update your `env.rb` to read:
+
+```ruby
+Sauce.config do |c|
+  c[:start_tunnel] = !(ENV['DISABLE_TUNNEL' == '1')
+end
+```
+
+Then you can invoke `cucumber` with: 
+
+`DISABLE_TUNNEL=1 cucumber features/killerapp.feature` 
+
+It will use the Sauce Connect tunnel you have running in another terminal, greatly reducing the cycle-time for running `cucumber`
