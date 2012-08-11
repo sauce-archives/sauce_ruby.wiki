@@ -1,6 +1,3 @@
-# Sauce for Ruby
-
-
 
 ## Frequently Asked Questions
 
