@@ -5,8 +5,7 @@
 In order to use the Sauce gem's Cucumber+Capybara support, add the following to your `features/support/env.rb`
 
 ```ruby
-require 'sauce/capybara'
-require 'sauce/capybara/cucumber'
+require 'sauce/cucumber'
 ```
 
 The integration is enabled by way of the `@selenium` tag in Cucumber. For example's sake, let's write a quick Feature for some of [DuckDuckGo's !bang syntax](http://duckduckgo.com/bang.html)
