@@ -20,7 +20,7 @@ Feature: Search for Ruby gems with !rubygems
   Scenario: Finding the Sauce gem
     Given I am on the DDG homepage
     When I search for "!rubygems sauce"
-    Then I should see an match on the Ruby Gems search page
+    Then I should see an exact match on the Ruby Gems search page
 ```
 
 In the above example, the Sauce gem will handle wrapping the entire "Finding the Sauce gem" scenario with the necessary hooks to install a custom Capybara driver and report the necessary job information to Sauce Labs.
@@ -64,7 +64,7 @@ The `:start_tunnel` setting will start Sauce Connect at the beginning of a `cucu
 
 ```ruby
 Sauce.config do |c|
-  c[:start_tunnel] = !(ENV['DISABLE_TUNNEL' == '1')
+  c[:start_tunnel] = !(ENV['DISABLE_TUNNEL'] == '1')
 end
 ```
 
