@@ -1,3 +1,11 @@
+## Goals
+
+The guiding goals of developing the Sauce gem are:
+
+ * To make it *trivial* to run **many** test cases in parallel on top of Sauce
+ * To allow for seamless integration with Sauce, in both directions. A test case should never be "locked" to Sauce, running Selenium locally should always be feasible.
+ * To require as little setup or configuration as possible
+
 ## Components
 
 The Sauce ruby gem, as of 2.1, is split into different "peripheral" gems to accommodate different styles of testing.
