@@ -18,7 +18,7 @@ Currently this includes:
 
 ## Frequently Asked Questions
 
-See the [FAQ](FAQ)
+See the [FAQ](wiki/FAQ)
 
 ## Using Cucumber with Sauce Labs
 
