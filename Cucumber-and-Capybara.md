@@ -34,7 +34,7 @@ Given /^I am on the DDG homepage$/ do
   visit 'http://duckduckgo.com'
 end
 
-When /^I search for "([^"]*)"$/ |query|
+When /^I search for "([^"]*)"$/ do |query|
   @query = query
   fill_in 'q', :with => query
 end
