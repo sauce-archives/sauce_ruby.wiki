@@ -47,6 +47,9 @@ end
 
 ```
 
+## Integrating with Cucumber/Rails
+[Check The Docs Here](https://github.com/sauce-labs/sauce_ruby/wiki/Cucumber-Rails)
+
 ## Testing internal sites
 
 The Sauce gem contains supports [Sauce Connect](https://saucelabs.com/docs/sauce-connect) out of the box, but it is disabled by default for Cucumber+Capybara integration.
@@ -74,3 +77,7 @@ Then you can invoke `cucumber` with:
 `DISABLE_TUNNEL=1 cucumber features/killerapp.feature` 
 
 It will use the Sauce Connect tunnel you have running in another terminal, greatly reducing the cycle-time for running `cucumber`
+
+## Issues
+### My Tests are tagged with '@selenium' but they're still running locally
+This sounds like a collision between the sauce-cucumber gem and capybara's cucumber integration.  Check out the [Cucumber Rails Integration](https://github.com/sauce-labs/sauce_ruby/wiki/Cucumber-Rails) docs.
