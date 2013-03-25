@@ -37,6 +37,7 @@ end
 When /^I search for "([^"]*)"$/ do |query|
   @query = query
   fill_in 'q', :with => query
+  click_button "search_button_homepage"
 end
 
 Then /^I should see an exact match on the Ruby Gems search page$/ do
