@@ -70,7 +70,7 @@ Sauce::Config can load variables from a simple YAML config file.  The gem search
 
 1. PROJECT_ROOT/ondemand.yml
 1. PROJECT_ROOT/config/ondemand.yml
-1. __FILE__/../../../ondemand.yml
+1. __ FILE__/../../../ondemand.yml
 1. ~/.sauce/ondemand.yml
 
 ```yaml
@@ -112,6 +112,8 @@ Sauce.config do |config|
     ["Linux", "Firefox", "19],
     ["OSX 10.6", "Chrome", nil]
   ]
+end
+```
 
 Check out the list of (all available platforms here)[https://saucelabs.com/docs/platforms]
 
