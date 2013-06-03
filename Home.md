@@ -16,6 +16,9 @@ Currently this includes:
  * **sauce-cucumber.gem** ([documentation](wiki/Cucumber-and-Capybara)) - Gem for adding [Cucumber](https://github.com/cucumber/cucumber) [Hooks](https://github.com/cucumber/cucumber/wiki/Hooks) to make writing Sauce-powered scenarios easier.
  * **sauce-jasmine.gem** ([documentation](wiki/Jasmine)) - Gem built around the [Jasmine gem](https://github.com/pivotal/jasmine-gem) to support running [Jasmine](https://github.com/pivotal/jasmine) JavaScript tests.
 
+## Configuration
+Check out the (in)Complete guide to configuration (Here)[https://github.com/sauce-labs/sauce_ruby/wiki/Configuration----The-(in)Complete-Guide].  It includes full details of every configuration option and how to customise the environment before your tests run.
+
 ## Frequently Asked Questions
 
 See the [FAQ](wiki/FAQ)
