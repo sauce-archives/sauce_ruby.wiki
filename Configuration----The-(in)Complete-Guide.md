@@ -62,8 +62,8 @@ The gem will load from the following sources in turn, and each option set will o
 1. Heroku Environment
 1. Passed in options
 
-### Option Names
-Each option is called "SAUCE_OPTION", with some options being aliased.  A full list of options, with their aliases, is available below.
+### Environment Variables
+Any environment variable starting with "SAUCE_" will be converted into an option and set.  Additionally, some options have aliases, which are listed below.
 
 ### YAML File
 Sauce::Config can load variables from a simple YAML config file.  The gem searches for a file called 'ondemand.yml', stopping with the first one it finds:
@@ -73,12 +73,13 @@ Sauce::Config can load variables from a simple YAML config file.  The gem search
 1. __ FILE__/../../../ondemand.yml
 1. ~/.sauce/ondemand.yml
 
+Each key is converted directly to a symbol (with to_sym)
 ```yaml
-SAUCE_JOB_NAME = "A YAML Job"
-SAUCE_HOST = "bees.oprah.com"
+job_name = "A YAML Job" #=> :job_name
+host = "bees.oprah.com" #=> :host
 ```
 
-See below for a full list of options and their keys.
+See below for a full list of options.
 
 ### Heroku
 **_COMING SOON_**
@@ -154,9 +155,9 @@ end
 |------|-------------------------------------|-------|-------|
 |:username|Sauce Labs Username|SAUCE_USERNAME|SAUCE_USER_NAME|
 |:access_key|Sauce Labs Access key|SAUCE_ACCESS_KEY|SAUCE_API_KEY|
-|:application_host|Hostname for Sauce::Connect to tunnel to||
-|:application_port|Port for Sauce::Connect to tunnel to||
-|:browser|Browser to use during session|SAUCE_BROWSER||
+|:application_host|Hostname for Sauce::Connect to tunnel to|SAUCE_APPLICATION_HOST|
+|:application_port|Port for Sauce::Connect to tunnel to|SAUCE_APPLICATION_PORT|
+|:browser|Browser to use during session|SAUCE_BROWSER|SAUCE_BROWSER|
 |:browsers|Array of Platforms to test against|SAUCE_BROWSERS|SAUCE_ONDEMAND_BROWSERS|
 |:browser_version|Version of Browser to use during session|SAUCE_BROWSER_VERSION|
 |:build|Build this session is for|BUILD_NUMBER|TRAVIS_BUILD_NUMBER, CIRCLE_BUILD_NUMBER|
@@ -164,5 +165,5 @@ end
 |:job_name|Name to give this job in Sauce Labs|SAUCE_JOB_NAME|JOB_NAME|
 |:user_extensions_url|URL of user extensions to start Firefox with|SAUCE_USER_EXTENSIONS_URL|
 |:os|Operating system to use during session|SAUCE_OS|
-|:start_local_application|Boolean - Whether to start local Rails instance or not||
-|:start_tunnel|Boolean - Whether to start Sauce::Connect||
+|:start_local_application|Boolean - Whether to start local Rails instance or not|SAUCE_START_LOCAL_APPLICATION|
+|:start_tunnel|Boolean - Whether to start Sauce::Connect|SAUCE_START_TUNNEL|
