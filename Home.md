@@ -19,6 +19,9 @@ Currently this includes:
 ## Configuration
 Check out the (in)Complete guide to configuration (Here)[https://github.com/sauce-labs/sauce_ruby/wiki/Configuration----The-(in)Complete-Guide].  It includes full details of every configuration option and how to customise the environment before your tests run.
 
+## Run tests in parallel
+The Gem includes builtin support for running your tests in parallel using Cucumber & Capybara, or RSpec.  Check out the [Parallelisation Guide](https://github.com/sauce-labs/sauce_ruby/wiki/Concurrent-Testing).
+
 ## Frequently Asked Questions
 
 See the [FAQ](wiki/FAQ)
