@@ -5,8 +5,8 @@ Configuration for the Sauce gem is done with the Sauce.config class.  The most c
 
 ```ruby
 Sauce.config do |config|
-  c[:name] = "An example of Sauce::Config"
-  c[:start_tunnel] = true
+  config[:name] = "An example of Sauce::Config"
+  config[:start_tunnel] = true
 end
 ```
 
