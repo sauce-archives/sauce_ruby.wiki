@@ -30,13 +30,13 @@ Note that the Browsers array will function normally during non-parallel tests, e
 ```bash
 $ rake sauce:spec                             # Run all specs in spec at max concurrency
 $ rake sauce:spec[spec/dynamic_email.spec]    # Run only dynamic_email.spec at max concurrency
-$ rake sauce:spec[spec/dynamic_email.spec, 8] # Run only dynamic_email.spec, at most 8 parallel instances
+$ rake sauce:spec[spec/dynamic_email.spec,8] # Run only dynamic_email.spec, at most 8 parallel instances
 ```
 
 ```bash
 $ rake sauce:features                                # Run all features at max concurrency
 $ rake sauce:features[spec/dynamic_email.feature]    # Run only dynamic_email.feature at max concurrency
-$ rake sauce:features[spec/dynamic_email.feature, 8] # Run only dynamic_email.feature, at most 8 parallel instances
+$ rake sauce:features[spec/dynamic_email.feature,8] # Run only dynamic_email.feature, at most 8 parallel instances
 ```
 
 ```bash
