@@ -110,7 +110,7 @@ You can run each individual test/spec against multiple browsers by configuring t
 Sauce.config do |config|
   config[:browsers] = [
     ["Windows 7", "Internet Explorer", "9"],
-    ["Linux", "Firefox", "19],
+    ["Linux", "Firefox", "19"],
     ["OSX 10.6", "Chrome", nil]
   ]
 end
