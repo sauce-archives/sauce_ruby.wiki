@@ -1,3 +1,5 @@
+__These docs need updating to reflect the existence of the Cucumber parallel testing task in sauce_ruby__
+
 # Using the parallel_test gem
 
 Running parallel [Cucumber and Capybara]() based tests on top of Sauce is *very* easy. This document covers using the [parallel_tests](https://github.com/grosser/parallel_tests) gem for running multiple Cucumber features at once.
