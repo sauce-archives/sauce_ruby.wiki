@@ -103,32 +103,12 @@ Turn on the Sauce voodoo by tagging each feature block with @selenium like this:
     $ vim ./features/ramen_feature.rb
 
 ```ruby
-require "spec_helper"
+  Feature: Finding ramen
 
-describe "Wikipedia's Ramen Page", :sauce => true do
-  it "Should mention the inventor of instant Ramen" do
-    visit "http://en.wikipedia.org/"
-    fill_in 'search', :with => "Ramen"
-    click_button "searchButton"
-    page.should have_content "Momofuku Ando"
-  end 
-end
-```
-That's one spec, how about another?
-
-    $ vim ./spec/features/miso_spec.rb
-
-```ruby
-require "spec_helper"
-
-describe "Wikipedia's Miso Page", :sauce => true do
-  it "Should mention a favorite type of Miso" do
-    visit "http://en.wikipedia.org/"
-    fill_in 'search', :with => "Miso"
-    click_button "searchButton"
-    page.should have_content "Akamiso"
-  end 
-end
+  @selenium
+  Scenario: I should be able to find delicious Ramen on Wikipedia 
+    When I go to Wikipedia.com
+    # SNIP #
 ```
 
 And that's everything!
