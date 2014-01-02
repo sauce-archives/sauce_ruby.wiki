@@ -27,22 +27,34 @@ Platforms are read from the "Browsers" option, and each platform is used once fo
 Note that the Browsers array will function normally during non-parallel tests, eg, by running each test in each platform in turn.
 
 ## Rake Tasks
+### Set up
+```bash
+$ rake sauce:install:spec     # Create spec/sauce_helper.rb, add a require for it to spec/spec_helper.rb
+$ rake sauce:install:features # Create features/support/sauce_helper.rb
+```
+
+### RSpec
 ```bash
 $ rake sauce:spec                                               # Run all specs in spec at max concurrency
 $ rake sauce:spec specs="spec/dynamic_email.spec"               # Run only dynamic_email.spec at max concurrency
 $ rake sauce:spec specs="spec/dynamic_email.spec" concurrency=8 # Run only dynamic_email.spec, at most 8 parallel instances
 ```
 
+### Cucumber
 ```bash
 $ rake sauce:features                                                      # Run all features at max concurrency
 $ rake sauce:features features="spec/dynamic_email.feature"                # Run only dynamic_email.feature at max concurrency
 $ rake sauce:features features="spec/dynamic_email.feature" concurrency=8  # Run only dynamic_email.feature, at most 8 parallel instances
 ```
 
-```bash
-$ rake sauce:install:spec     # Create spec/sauce_helper.rb, add a require for it to spec/spec_helper.rb
-$ rake sauce:install:features # Create features/support/sauce_helper.rb
-```
+### Task options
+    features                 Files or locations containing features to run      (default: ./features)
+    specs                    Files or locations containing specs to run         (default: ./spec)
+    concurrency              How many concurrent tests to run                   (default:  Your account's max)
+    test_options             Arbitrary options to pass to cucumber or rspec 
+                                 eg: test_options='--fail-fast'
+    parallel_test_options    Arbitrary options to pass to the parallel_tests gem 
+                                 eg: parallel_test_options='--group-by scenarios'
 
 ## Changes required to your application
 Any behaviour that takes place during a non-concurrent run (say, with `$ rspec`) will occur during concurrent tests.  This means you may need to change your test code or application config somewhat to accommodate parallel testing.
