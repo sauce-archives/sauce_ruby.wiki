@@ -55,6 +55,7 @@ $ rake sauce:features features="spec/dynamic_email.feature" concurrency=8  # Run
                                  eg: test_options='--fail-fast'
     parallel_test_options    Arbitrary options to pass to the parallel_tests gem 
                                  eg: parallel_test_options='--group-by scenarios'
+See the [Parallel Tests Readme](https://github.com/grosser/parallel_tests) for all available options.
 
 ## Changes required to your application
 Any behaviour that takes place during a non-concurrent run (say, with `$ rspec`) will occur during concurrent tests.  This means you may need to change your test code or application config somewhat to accommodate parallel testing.
@@ -110,4 +111,4 @@ These methods will only perform actions for the first thread, so you can safely 
 * SAUCE_PERFILE_BROWSER -- A JSONified hash listing what environment this process should use for which file under test
 
 ## References
-* [Parallel Tests gem](https://github.com/grosser/parallel_tests) -- Extra details on parallel support
+* [Parallel Tests gem](https://github.com/grosser/parallel_tests) -- The gem we're driving everything with (with judicious monkey patching)
