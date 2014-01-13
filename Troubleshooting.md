@@ -2,6 +2,7 @@
 ## General
 * Ensure your specs are tagged :sauce => true
 * Ensure you're requiring the gem in your spec_helper
+* Check if the latest version of the gem solves your problem
 
 ## Specs only run for the first configured browser
 * Make sure you've tagged your example groups `:sauce => true`
@@ -10,6 +11,7 @@
 # Cucumber
 ## General
 * Ensure your features are tagged @selenium
+* Check if the latest version of the gem solves your problem
 
 # Parallel Testing
 ## Jobs on Sauce Labs can't see the system under test, Or "Test did not receive new commands for 90 seconds"
