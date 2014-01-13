@@ -2,6 +2,7 @@
 ## Rspec
 * Ensure your specs are tagged :sauce => true
 * Ensure you're requiring the gem in your spec_helper
+
 ## Cucumber
 * Ensure your features are tagged @selenium
 
