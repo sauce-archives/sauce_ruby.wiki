@@ -1,9 +1,14 @@
-# General Steps
-## Rspec
+# RSpec
+## General
 * Ensure your specs are tagged :sauce => true
 * Ensure you're requiring the gem in your spec_helper
 
-## Cucumber
+## Specs only run for the first configured browser
+* Make sure you've tagged your example groups `:sauce => true`
+* Make sure you've only configured `[:browsers]`, not `[:browser]`, in Sauce.config
+
+# Cucumber
+## General
 * Ensure your features are tagged @selenium
 
 # Parallel Testing
