@@ -5,7 +5,7 @@ The Rails integration gem for Cucumber has the potential to interfere with the c
 # Gemfile
 
 ```ruby
-gem :test do
+group :test do
   gem "cucumber-rails", :require => false
   gem "sauce-cucumber", :require => false
 end
