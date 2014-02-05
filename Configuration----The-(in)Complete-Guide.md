@@ -103,8 +103,16 @@ Sauce.config do |config|
 end
 ```
 
+Alternatively, you can set the `:browsers` property in the `config` object to a single array, much like configuring [multiple platforms](#wiki-multiple-platforms).
+
+```ruby
+Sauce.config do |config|
+  config[:browsers] = ["Windows 7", "Internet Explorer", "9"]
+end
+```
+
 ### Multiple Platforms
-You can run each individual test/spec against multiple browsers by configuring the browser array.  This requires you to have set up your tests properly for RSpec or Test::Unit integration (See the (Readme)[https://github.com/sauce-labs/sauce_ruby/blob/master/README.markdown]).
+You can run each individual test/spec against multiple browsers by configuring the browser array.  This requires you to have set up your tests properly for RSpec or Test::Unit integration (See the [Readme](https://github.com/sauce-labs/sauce_ruby/blob/master/README.markdown)).
 
 ```ruby
 Sauce.config do |config|
@@ -116,7 +124,7 @@ Sauce.config do |config|
 end
 ```
 
-Check out the list of (all available platforms here)[https://saucelabs.com/docs/platforms]
+Check out the list of [all available platforms here](https://saucelabs.com/docs/platforms)
 
 ###Note about Chrome
 When using Chrome, you must set the version to ```nil```.
