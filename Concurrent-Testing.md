@@ -172,6 +172,7 @@ In order to run parallel tests effectively, your test code *must* be able to run
  * If you can use a remote staging server and not have test data collisions, do it - ideally one that closely represents production and can handle many clients simultaneously.  Spinning servers up and down is a sucker's game.
  * If you have to share a staging server, consider using `ENV[TEST_ENV_NUMBER]` to make unique test data;  Appending it to strings or using it to index into arrays.
  * Make sure your tests pass on a single platform first.  When testing with Sauce, Chrome is the fastest browser, so if you run your tests with Chrome first then you can confidently say that the app isn't fundamentally broken before spending more time running the tests on slower browsers.
+ * Are these docs wrong?  Can you explain better?  Open an issue, we love feedback!
 
 # References
 * [Parallel Tests gem](https://github.com/grosser/parallel_tests) -- The gem we're driving everything with (with judicious monkey patching)
