@@ -1,3 +1,7 @@
+# Installing the Gem
+## 'NoMethodError: undefined method `size' for nil:NilClass' on bundle install
+We think this is a corrupt gem tarball;  Try removing the tarball and fetching it again.  Check out https://github.com/saucelabs/sauce_ruby/issues/171 for more discussion or if this doesn't help
+
 # RSpec
 ## General
 * Ensure your specs are tagged :sauce => true
