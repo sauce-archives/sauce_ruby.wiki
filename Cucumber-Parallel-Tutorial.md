@@ -46,7 +46,7 @@ Create a template sauce_helper, by running:
     $ rake sauce:install:features
 ```
 
-Now, open the new features/support/sauce_helper.rb file, and configure your desired test platforms. Here's an example:
+Now, open the new ./features/support/sauce_helper.rb file, and configure your desired test platforms. Here's an example:
 
 ```ruby
 # Use Capybara integration
@@ -66,7 +66,7 @@ end
 
 Check out [our platforms page](http://saucelabs.com/docs/platforms) for available platforms (130+ and counting!).
 
-Inside the newly created spec/sauce_helper.rb, just under the other `require` statements, we'll add requires for sauce/cucumber and tell Capybara to use the Sauce Labs driver:
+Inside the newly created ./features/support/sauce_helper.rb, just under the other `require` statements, we'll add requires for sauce/cucumber and tell Capybara to use the Sauce Labs driver:
 
 ```ruby
 # Use Capybara integration
