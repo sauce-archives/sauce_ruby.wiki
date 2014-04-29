@@ -82,8 +82,8 @@ $ rake sauce:install:features # Create features/support/sauce_helper.rb
 ### RSpec
 ```bash
 $ rake sauce:spec                                               # Run all specs in spec at max concurrency
-$ rake sauce:spec[spec/dynamic_email.spec]                      # Run only dynamic_email.spec at max concurrency
-$ rake sauce:spec[spec/dynamic_email.spec,8]                    # Run only dynamic_email.spec, at most 8 parallel instances
+$ rake sauce:spec specs="spec/dynamic_email.spec"               # Run only dynamic_email.spec at max concurrency
+$ rake sauce:spec specs="spec/dynamic_email.spec" concurrency=8 # Run only dynamic_email.spec, at most 8 parallel instances
 ```
 
 ### Cucumber
