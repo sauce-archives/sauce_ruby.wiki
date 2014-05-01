@@ -10,7 +10,14 @@ Simply start Sauce Connect using the -i flag (or --tunnel-identifier) and provid
 java -jar Sauce-Connect.jar YOUR-SAUCE-USERNAME YOUR-SAUCE-API-KEY -i "NameRankAndSerialNumber"
 ```
 
-It is not currently possible to create identified tunnels with the Sauce Connect gem; They must be started on the command line.
+You can also set connect_options in your test config to start an identified tunnel
+
+```ruby
+Sauce.config do |c|
+  c[:start_tunnel] = true
+  c[:connect_options] = { :-i => "NameRankAndSerialNumber" }
+end
+```
 
 ## Making your Scripts use an Identified Tunnel
 
