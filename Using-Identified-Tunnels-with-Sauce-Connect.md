@@ -15,7 +15,7 @@ You can also set connect_options in your test config to start an identified tunn
 ```ruby
 Sauce.config do |c|
   c[:start_tunnel] = true
-  c[:connect_options] = { :-i => "NameRankAndSerialNumber" }
+  c[:connect_options] = { "i" => "NameRankAndSerialNumber" }
 end
 ```
 
