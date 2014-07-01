@@ -82,20 +82,19 @@ $ rake sauce:install:features # Create features/support/sauce_helper.rb
 ### RSpec
 ```bash
 $ rake sauce:spec                                               # Run all specs in spec at max concurrency
-$ rake sauce:spec specs="spec/dynamic_email.spec"               # Run only dynamic_email.spec at max concurrency
-$ rake sauce:spec specs="spec/dynamic_email.spec" concurrency=8 # Run only dynamic_email.spec, at most 8 parallel instances
+$ rake sauce:spec test_files="spec/dynamic_email.spec"               # Run only dynamic_email.spec at max concurrency
+$ rake sauce:spec test_files="spec/dynamic_email.spec" concurrency=8 # Run only dynamic_email.spec, at most 8 parallel instances
 ```
 
 ### Cucumber
 ```bash
 $ rake sauce:features                                                      # Run all features at max concurrency
-$ rake sauce:features features="spec/dynamic_email.feature"                # Run only dynamic_email.feature at max concurrency
-$ rake sauce:features features="spec/dynamic_email.feature" concurrency=8  # Run only dynamic_email.feature, at most 8 parallel instances
+$ rake sauce:features test_files="spec/dynamic_email.feature"                # Run only dynamic_email.feature at max concurrency
+$ rake sauce:features test_files="spec/dynamic_email.feature" concurrency=8  # Run only dynamic_email.feature, at most 8 parallel instances
 ```
 
 ### Task options
-    features                 Files or locations containing features to run      (default: ./features)
-    specs                    Files or locations containing specs to run         (default: ./spec)
+    test_files                 Files or locations containing features/specs to run      (default: ./features or ./spec)
     concurrency              How many concurrent tests to run                   (default:  Your account's max)
     test_options             Arbitrary options to pass to cucumber or rspec 
                                  eg: test_options='--fail-fast'
