@@ -1,10 +1,16 @@
 ## Introduction
 
-[Cucumber](http://cukes.info) is a behavior-driven development framework that, when coupled with [Capybara](http://jnicklas.github.com/capybara/), provides a very good foundation for writing acceptance tests that use Sauce Labs.
+[Cucumber](http://cukes.info) is a behavior-driven development framework that, when coupled with [Capybara](http://jnicklas.github.com/capybara/), provides a very good foundation for writing acceptance tests that use Sauce Labs.  This guide assume you've already got a handle on Cucumber, and you're now wanting to write tests against Sauce Labs' cloud.
 
-In order to use Cucumber + Capybara, install the `sauce-cucumber` gem with `gem install sauce-cucumber` and  add the following to your `features/support/env.rb`
+In order to use Capybara with Cucumber on Sauce Labs, you'll need to install the 'sauce-cucumber' and 'capybara' gems and add them to your `features/support/env.rb`
 
+```bash
+gem install sauce-cucumber
+gem install capybara
+```
 ```ruby
+# Inside features/support/env.rb
+require 'capybara/cucumber'
 require 'sauce/cucumber'
 ```
 
