@@ -175,3 +175,9 @@ In order to run parallel tests effectively, your test code *must* be able to run
 
 # References
 * [Parallel Tests gem](https://github.com/grosser/parallel_tests) -- The gem we're driving everything with (with judicious monkey patching)
+
+# Terminate zombie processes
+
+The sauce_ruby gem will refuse to run in parallel if there are zombie processes from previous parallel test runs. On OSX and Linux, an easy way to terminate these is with the [following shell command](http://unix.stackexchange.com/questions/50555/kill-many-instances-of-a-running-process-with-one-command):
+
+`for pid in $(ps -ef | awk '/[T]EST_ENV_NUMBER=/ {print $2}'); do kill -9 $pid; done`
