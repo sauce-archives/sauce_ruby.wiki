@@ -56,6 +56,7 @@ Configuration is done the same way as for standard test runs, with a Sauce.confi
 Platforms are read from the "Browsers" option, and each platform is used once for each test:
 
 ```ruby
+  # This should be in a specific location (see below)
   # This will run each test 3 times
   Sauce.config do |c|
     c[:browsers] = [
