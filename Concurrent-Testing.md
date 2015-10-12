@@ -9,7 +9,7 @@
 [parallel_tests](https://github.com/grosser/parallel_tests) is a sweet gem that lets you run your specs, tests or features in parallel. It's highly configurable and takes away a lot of the concurrency pain on your behalf. You can use the parallel_tests gem as it stands.
 
 ### Sauce Gem 3.0+ Rake Tasks
-The Sauce gem also integrates a modified version of the parallel_tests gem, to take full advantage of the concurrency and multiple platform support Sauce Labs provides. These are accessibly through Rake tasks `sauce:spec` and `sauce:features`.
+The Sauce gem also integrates a modified version of the parallel_tests gem, to take full advantage of the concurrency and multiple platform support Sauce Labs provides. These are accessible through Rake tasks `sauce:spec` and `sauce:features`.
 
 ##The Differences
 The Sauce integration is currently targeted at RSpec and Cucumber, running on a local server you can spin up multiple copies of. It runs a copy of each test for each platform, and divides them up across all the concurrency available to your Sauce Labs account by default
