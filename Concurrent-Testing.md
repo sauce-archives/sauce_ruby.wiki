@@ -129,7 +129,7 @@ If your tests are reliant on database state, you may need to have multiple insta
 
 One way of doing this is to create a database for each concurrent test you'll run, and use the TEST_ENV_NUMBER environment variable to refer to them.
 
-For rails, there's a built in rake task in the parallel_tests gem, ```rake parallel:create```, and to keep your schema up to date after migrations, ```rake parallel:create```.
+For rails, there's a built in rake task in the parallel_tests gem, ```rake parallel:create```, and to keep your schema up to date after migrations, ```rake parallel:migrate```.
 
 You'll need to edit your database.yml:
 
